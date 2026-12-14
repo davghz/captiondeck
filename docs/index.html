@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaptionDeck · iPhone screenshot exporter for Mac</title>
+<meta name="description" content="Turn portrait screenshots and a tab-separated file into captioned PNGs locally on your Mac.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#161832;background:linear-gradient(125deg,#fafaff 48%,#e3dcff);font:18px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:5vw;display:grid;grid-template-columns:minmax(0,1fr) 29%;gap:7%;align-items:center;min-height:100vh}
+header{font-weight:800;color:#5437ad}
+h1{font-size:clamp(38px,5vw,65px);line-height:1.04;letter-spacing:-.05em;margin:.45em 0}
+h2{font-size:20px;margin:1.3em 0 .35em}
+code{display:block;background:#171735;color:#e8fff8;padding:14px;border-radius:10px;overflow-wrap:anywhere;font-size:15px;user-select:all}
+a{color:#5134a9}
+img{width:100%;border-radius:16px;box-shadow:0 20px 65px #37248240}
+small{display:block;margin-top:10px}
+@media(max-width:720px){main{display:flex;flex-direction:column;padding:28px 6vw;gap:32px}section{width:100%}img{max-width:260px}}
+</style>
+<main>
+<section>
+<header>CaptionDeck &nbsp; / &nbsp; macOS</header>
+<h1>Caption a whole set of iPhone screenshots.</h1>
+<p>Give each screenshot a headline and a gradient color in one tab-separated file. Export matching 1320 × 2868 PNGs in order, right on your Mac.</p>
+<h2>Install with Swift on macOS</h2>
+<code id="install">curl -fsSL https://raw.githubusercontent.com/davghz/captiondeck/v1.0.0/install.sh | bash</code>
+<small>Requires Xcode Command Line Tools. <a href="https://github.com/davghz/captiondeck/blob/v1.0.0/install.sh">Inspect installer</a></small>
+<h2>Try the sample in a fresh folder</h2>
+<code id="demo">~/CaptionDeck/captiondeck ~/CaptionDeck/example/slides.tsv exports</code>
+<h2>0.05 SOL per app</h2>
+Free for internal evaluation. To publish images for one app, including updates and localizations, <a href="https://github.com/davghz/captiondeck/issues/new?title=Commercial%20license%20request">request a license on GitHub</a>. Include only the public app name and wait for instructions from davghz.
+<small><a href="https://github.com/davghz/captiondeck">Source and usage</a> · <a href="https://github.com/davghz/captiondeck/blob/main/LICENSE.md">License terms</a></small>
+</section>
+<img src="preview.png" alt="Sample export with a headline above a fictional day planner">
+</main>
+</html>

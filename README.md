@@ -4,7 +4,17 @@ Make a matching set of captioned iPhone screenshots from one tab-separated file.
 
 <img src="preview.png" width="230" alt="A two-line headline above a sample day planner on an indigo gradient">
 
-## Try the sample
+## Install on macOS
+
+With Xcode Command Line Tools installed, run
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/davghz/captiondeck/v1.0.0/install.sh | bash
+```
+
+The [installer](install.sh) checks the release archive SHA-256 and builds in a temporary folder. It installs into a new ~/CaptionDeck directory. Try `~/CaptionDeck/captiondeck ~/CaptionDeck/example/slides.tsv exports` from a writable directory.
+
+## Try the sample from source
 
 Download and unpack [the source ZIP](https://github.com/davghz/captiondeck/archive/refs/heads/main.zip). In Terminal, inside the extracted folder, run
 
